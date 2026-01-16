@@ -45,7 +45,7 @@ This project is created for practicing Spring Data JPA concepts.
 ##  Tech Stack
 
 - **Java 21**  
-- **Spring Boot 3.x**  
+- **Spring Boot 3.5.3**  
 - **Spring Data JPA / Hibernate**  
 - **Spring AOP**  
 - **QueryDSL / Specification / QBE**  
