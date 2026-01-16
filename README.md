@@ -40,7 +40,6 @@ This project is created for practicing Spring Data JPA concepts.
 - CRUD REST endpoints for various entities  
 - Proper **request validation** using `@Valid` and `BindingResult`  
 - Error handling with custom exceptions
-- 
 ---
 
 ##  Tech Stack
