@@ -18,7 +18,7 @@ public class MoneyTransferServiceImpl implements MoneyTransferService {
 	@Autowired
 	BankAccountDao bankAccountDao;
 
-	@Transactional(rollbackOn =   { FinancialException.class} )
+	@Transactional(rollbackOn = { FinancialException.class })
 	@Override
 	public void sendMoney(Long fromAccount, Long toAccount, Integer amount) throws FinancialException, Exception {
 
@@ -26,6 +26,7 @@ public class MoneyTransferServiceImpl implements MoneyTransferService {
 		this.credit(toAccount, amount);// +
 
 	}
+
 	void debit(Long fromAccount, Integer amount) throws Exception, FinancialException {
 		Optional<BankAccount> result = this.bankAccountDao.findById(fromAccount);
 		if (result.isPresent()) {
@@ -57,9 +58,5 @@ public class MoneyTransferServiceImpl implements MoneyTransferService {
 			throw new Exception("Invalid account");
 		}
 	}
-
-
-
-
 
 }
